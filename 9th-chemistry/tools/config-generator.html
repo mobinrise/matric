@@ -1,0 +1,58 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Config Generator | Chemistry 9th MCQ</title>
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1 class="site-title">Config Generator</h1>
+      <p class="site-subtitle">Paste CSV to generate a CONFIG object for config.js.</p>
+      <nav class="nav">
+        <a data-preserve-selection="true" href="../index.html">Home</a>
+        <a data-preserve-selection="true" href="../quiz.html">Take Quiz</a>
+        <a data-preserve-selection="true" href="../results.html">Results</a>
+        <a data-preserve-selection="true" href="../qa.html">Short Q&amp;A</a>
+        <a data-preserve-selection="true" href="qa-export.html">Q&amp;A Export Tool</a>
+        <a data-preserve-selection="true" href="config-generator.html">Config Generator</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <h2 class="section-title">Input CSV</h2>
+      <p class="site-subtitle">Format: Chapter,Test,FormURL,ResultsSheetURL,QASheetURL</p>
+      <div class="copy-row">
+        <input id="csv-file" type="file" accept=".csv,text/csv" />
+        <span class="site-subtitle">Upload a CSV file or paste below.</span>
+      </div>
+      <textarea id="csv-input" spellcheck="false"></textarea>
+      <div class="copy-row">
+        <button id="generate-config" class="btn btn-primary">Generate CONFIG</button>
+        <span id="generate-status" class="site-subtitle"></span>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2 class="section-title">Output</h2>
+      <textarea id="config-output" spellcheck="false" readonly></textarea>
+      <div class="copy-row">
+        <button id="copy-config" class="btn btn-secondary">Copy Output</button>
+        <span id="copy-status" class="site-subtitle"></span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Paste the output into config.js. This tool does not modify your files.
+  </footer>
+
+  <script src="../config.js"></script>
+  <script src="../assets/app.js"></script>
+  <script src="../assets/config-generator.js"></script>
+</body>
+</html>

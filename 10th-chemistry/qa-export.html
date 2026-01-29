@@ -1,0 +1,49 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q&A Export Tool | Chemistry 10th MCQ</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1 class="site-title">Q&amp;A Export Tool</h1>
+      <p class="site-subtitle">Generate a single HTML snippet of all short Q&amp;A items.</p>
+      <nav class="nav">
+        <a data-preserve-selection="true" href="index.html">Home</a>
+        <a data-preserve-selection="true" href="quiz.html">Take Quiz</a>
+        <a data-preserve-selection="true" href="results.html">Results</a>
+        <a data-preserve-selection="true" href="qa.html">Short Q&amp;A</a>
+        <a data-preserve-selection="true" href="qa-export.html">Q&amp;A Export Tool</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="config-warning"></div>
+    <div id="fetch-warning"></div>
+
+    <section class="panel">
+      <div class="selection-row">
+        <span id="selection-badge" class="badge"></span>
+        <a id="change-test" class="link-button" data-preserve-selection="true" href="index.html">Change Test</a>
+      </div>
+      <div class="copy-row">
+        <button id="copy-export" class="btn btn-primary">Copy HTML</button>
+        <span id="copy-export-status" class="site-subtitle"></span>
+      </div>
+      <textarea id="qa-export-text" spellcheck="false"></textarea>
+    </section>
+  </main>
+
+  <footer>
+    Paste this HTML into a Google Sheets cell or sidebar.
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="assets/app.js"></script>
+  <script src="assets/qa-export.js"></script>
+</body>
+</html>

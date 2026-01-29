@@ -1,0 +1,54 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chemistry 9th MCQ Project</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1 class="site-title">Chemistry 9th MCQ Project</h1>
+      <p class="site-subtitle">Choose a chapter and test, then launch the quiz, results, or short Q&amp;A.</p>
+      <nav class="nav">
+        <a data-preserve-selection="true" href="index.html">Home</a>
+        <a data-preserve-selection="true" href="quiz.html">Take Quiz</a>
+        <a data-preserve-selection="true" href="results.html">Results</a>
+        <a data-preserve-selection="true" href="qa.html">Short Q&amp;A</a>
+        <a data-preserve-selection="true" href="tools/qa-export.html">Q&amp;A Export Tool</a>
+        <a data-preserve-selection="true" href="tools/config-generator.html">Config Generator</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="config-warning"></div>
+
+    <section class="panel">
+      <h2 class="section-title">Quick Start</h2>
+      <div class="toolbar">
+        <select id="chapter-select" aria-label="Select chapter"></select>
+        <select id="test-select" aria-label="Select test"></select>
+        <a id="start-button" class="btn btn-primary" href="quiz.html">Start</a>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2 class="section-title">All Chapters</h2>
+      <div id="chapter-grid" class="chapter-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    Configure each test in config.js to enable it.
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="assets/app.js"></script>
+  <script>
+    showConfigWarning("config-warning");
+    initIndexPage();
+  </script>
+</body>
+</html>

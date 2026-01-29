@@ -1,0 +1,50 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Short Q&A | Chemistry 10th MCQ</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1 class="site-title">Short Q&amp;A</h1>
+      <p class="site-subtitle">Quick revision cards sourced from the Q&amp;A sheet.</p>
+      <nav class="nav">
+        <a data-preserve-selection="true" href="index.html">Home</a>
+        <a data-preserve-selection="true" href="quiz.html">Take Quiz</a>
+        <a data-preserve-selection="true" href="results.html">Results</a>
+        <a data-preserve-selection="true" href="qa.html">Short Q&amp;A</a>
+        <a data-preserve-selection="true" href="qa-export.html">Q&amp;A Export Tool</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="config-warning"></div>
+    <div id="fetch-warning"></div>
+
+    <section class="panel">
+      <div class="selection-row">
+        <span id="selection-badge" class="badge"></span>
+        <a id="change-test" class="link-button" data-preserve-selection="true" href="index.html">Change Test</a>
+      </div>
+      <div class="copy-row">
+        <button id="copy-qa-html" class="btn btn-secondary">Copy HTML</button>
+        <span id="copy-status" class="site-subtitle"></span>
+      </div>
+      <div id="qa-summary" class="site-subtitle"></div>
+      <div id="qa-grid" class="card-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    Use the export tool for a full HTML string to paste into Google Sheets.
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="assets/app.js"></script>
+  <script src="assets/qa.js"></script>
+</body>
+</html>
